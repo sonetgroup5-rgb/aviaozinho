@@ -1,0 +1,131 @@
+{
+  "seo": {
+    "titulo": "Aviãozinho Bet: Casa de Apostas com Cashback de até 50%",
+    "descricao": "Aviãozinho Bet: apostas esportivas, e-sports, cassino online e ao vivo. Cashback de até 50% e saque via Pix direto do celular. 18+",
+    "dataPublicacao": "2026-12-01",
+    "dataAtualizacao": "2026-12-18"
+  },
+  "hero": {
+    "titulo": "Jogar na",
+    "tituloDestaque": "Aviãozinho Bet",
+    "subtitulo": ""
+  },
+  "ctas": {
+    "hero": { "texto": "Começar agora", "link": "https://aviaozinho.net/" },
+    "ofertas": { "texto": "Começar agora", "link": "https://aviaozinho.net/" },
+    "comoComecar": { "texto": "Começar agora", "link": "https://aviaozinho.net/" }
+  },
+  "marca": {
+    "rotulo": "Aviãozinho Bet",
+    "titulo": "Uma casa de apostas completa, na palma da mão.",
+    "paragrafos": [
+      "A Aviãozinho Bet é a casa de apostas que reúne apostas esportivas, e-sports, cassino online e cassino ao vivo em um só lugar. Cadastro rápido, depósito e saque via Pix e cashback de até 50% para você jogar mais.",
+      "Acompanhe as odds do seu time, entre numa partida de e-sports ou sente numa mesa ao vivo sem trocar de aba. Tudo roda no navegador, leve e pensado primeiro para o celular."
+    ]
+  },
+  "comoFunciona": {
+    "rotulo": "Como funciona",
+    "passos": [
+      { "titulo": "Crie sua conta", "texto": "Cadastro em poucos minutos, direto do celular.", "link": "/como-criar-conta/" },
+      { "titulo": "Deposite via Pix", "texto": "Saldo disponível na hora, sem burocracia.", "link": "/pix/" },
+      { "titulo": "Escolha onde jogar", "texto": "Apostas esportivas, e-sports, cassino online ou ao vivo.", "link": "" },
+      { "titulo": "Receba cashback", "texto": "Até 50% do valor volta como saldo na sua conta.", "link": "/cashback/" }
+    ],
+    "nota": "Saques via Pix direto para a conta do seu CPF. Proibido para menores de 18 anos."
+  },
+  "modalidades": {
+    "rotulo": "Produtos",
+    "titulo": "Tudo o que a Aviãozinho Bet oferece",
+    "intro": "A Aviãozinho Bet é uma casa de apostas online completa. Em uma única conta, você aposta em esportes, acompanha campeonatos de e-sports, joga no cassino online e senta à mesa do cassino ao vivo — tudo pelo celular e com cashback de até 50%.",
+    "itens": [
+      {
+        "titulo": "Apostas esportivas",
+        "texto": "Aposte em futebol, basquete, tênis, vôlei e muito mais. Na Aviãozinho Bet você encontra mercados pré-jogo e ao vivo, odds competitivas e os principais campeonatos do Brasil e do mundo.",
+        "link": "/apostas-esportivas/"
+      },
+      {
+        "titulo": "E-sports",
+        "texto": "Counter-Strike, League of Legends, Valorant, Dota 2 e outros títulos. Acompanhe os torneios e aposte nas suas equipes favoritas de e-sports na Aviãozinho Bet.",
+        "link": "/e-sports/"
+      },
+      {
+        "titulo": "Cassino online",
+        "texto": "Slots, crash games como o Aviator e jogos instantâneos dos principais provedores. O cassino online da Aviãozinho Bet tem rodadas rápidas e cashback de até 25% em slots.",
+        "link": "/cassino/"
+      },
+      {
+        "titulo": "Cassino ao vivo",
+        "texto": "Roleta, blackjack, baccarat e game shows com dealers reais, transmitidos em tempo real. Viva a experiência de um cassino de verdade sem sair de casa.",
+        "link": "/cassino-ao-vivo/"
+      }
+    ]
+  },
+  "quemSomos": {
+    "rotulo": "Quem somos",
+    "titulo": "Quem é a",
+    "tituloDestaque": "Aviãozinho Bet",
+    "intro": "A Aviãozinho Bet nasceu com uma ideia simples: tornar as apostas online mais rápidas, transparentes e divertidas para quem está no Brasil.",
+    "imagem": "/assets/quem-somos.webp",
+    "imagemAlt": "Mascote da Aviãozinho Bet com uniforme de comissária de bordo",
+    "paragrafos": [
+      "Somos uma casa de apostas brasileira, feita para quem quer jogar com praticidade e segurança. Criamos a Aviãozinho Bet para reunir apostas esportivas, e-sports, cassino online e cassino ao vivo em uma experiência rápida, com pagamento via Pix e suporte em português.",
+      "Acreditamos em diversão com responsabilidade: ferramentas de limite, transparência em cada aposta e atendimento de verdade.",
+      "Nosso compromisso é oferecer uma plataforma estável, odds competitivas e promoções claras, sem letras miúdas. Cada detalhe da Aviãozinho Bet foi pensado para o jogador brasileiro: navegação simples no celular, pagamentos em reais e atendimento que entende você."
+    ],
+    "pilares": [
+      { "titulo": "Segurança", "texto": "Dados protegidos com criptografia e verificação de conta para manter sua experiência segura." },
+      { "titulo": "Pagamentos via Pix", "texto": "Depósitos na hora e saques rápidos direto para a conta cadastrada no seu CPF." },
+      { "titulo": "Atendimento humano", "texto": "Atendimento humano e ágil sempre que você precisar, todos os dias." },
+      { "titulo": "Jogo responsável", "texto": "Limites de depósito, pausas e autoexclusão para você jogar com controle." }
+    ],
+    "linkTexto": "Conheça a Aviãozinho Bet →"
+  },
+  "ofertas": {
+    "rotulo": "Oferta",
+    "pre": "Cashback de até",
+    "valor": "50%",
+    "texto": "Parte do valor apostado volta para a sua conta. Mais fôlego para o próximo voo.",
+    "promocoesRotulo": "Promoções",
+    "promocoes": [
+      { "nome": "Giros extras", "valor": "+4.000", "texto": "Resgate mais de 4000 giros extras todo dia.", "link": "/giros-extras/" },
+      { "nome": "Aviator", "valor": "25%", "texto": "Cashback de 25% no Aviator.", "link": "/aviator/" },
+      { "nome": "Slots", "valor": "25%", "texto": "Cashback de 25% em slots.", "link": "/cassino/" }
+    ],
+    "nota": "Promoções sujeitas aos termos de uso do site. Proibido para menores de 18 anos."
+  },
+  "comoComecar": {
+    "rotulo": "Como começar",
+    "titulo": "Como criar sua conta na Aviãozinho Bet",
+    "texto": "Abrir uma conta na Aviãozinho Bet leva poucos minutos. O cadastro é feito direto pelo navegador do celular, sem baixar aplicativo, e você já pode depositar e começar a apostar no mesmo momento.",
+    "subtitulo": "Depósito e saque via Pix",
+    "textoPix": "Na Aviãozinho Bet, os pagamentos são feitos por Pix: o depósito cai na hora e os saques vão direto para a conta bancária cadastrada no seu CPF, 24 horas por dia, sem burocracia.",
+    "passos": [
+      { "titulo": "Acesse o site da Aviãozinho Bet", "texto": "Clique em Começar agora e abra a página de cadastro." },
+      { "titulo": "Preencha seus dados", "texto": "Informe nome, CPF, e-mail e crie uma senha segura. É obrigatório ter 18 anos ou mais." },
+      { "titulo": "Faça seu primeiro depósito", "texto": "Escolha o valor, gere o código Pix e pague pelo app do seu banco." },
+      { "titulo": "Escolha onde apostar", "texto": "Esportes, e-sports, cassino online ou cassino ao vivo — com cashback de até 50%." }
+    ]
+  },
+  "jogoResponsavel": {
+    "rotulo": "Jogo responsável",
+    "titulo": "Jogo responsável na Aviãozinho Bet",
+    "paragrafos": [
+      "Apostar deve ser diversão, nunca uma forma de renda. Por isso, a Aviãozinho Bet oferece ferramentas para você manter o controle: limites de depósito, limites de tempo de sessão, pausas temporárias e autoexclusão. Se sentir que perdeu o controle, procure ajuda.",
+      "A Aviãozinho Bet é proibida para menores de 18 anos."
+    ],
+    "imagem": "/assets/jogo-responsavel.webp",
+    "imagemAlt": "Mascote da Aviãozinho Bet jogando videogame"
+  },
+  "faqRotulo": "Dúvidas",
+  "faqTitulo": "Perguntas frequentes",
+  "faq": [
+    { "pergunta": "O que é a Aviãozinho Bet?", "resposta": "A Aviãozinho Bet é uma casa de apostas online com apostas esportivas, e-sports, cassino online e cassino ao vivo. Tudo direto do celular, com depósito e saque via Pix." },
+    { "pergunta": "O que posso jogar na Aviãozinho Bet?", "resposta": "Você encontra quatro produtos: apostas esportivas, e-sports, cassino online (slots e crash games como o Aviator) e cassino ao vivo, com dealers em tempo real." },
+    { "pergunta": "Como me cadastrar na Aviãozinho Bet?", "resposta": "Clique em Começar agora, preencha nome, CPF, e-mail e senha e confirme seus dados. O cadastro na Aviãozinho Bet leva poucos minutos e é feito pelo celular." },
+    { "pergunta": "A Aviãozinho Bet tem cashback?", "resposta": "Sim. A Aviãozinho Bet oferece cashback de até 50%, além de cashback de até 25% no Aviator e em slots. Confira as condições na página de promoções." },
+    { "pergunta": "Qual o valor mínimo para jogar?", "resposta": "As apostas começam a partir de R$ 1." },
+    { "pergunta": "Como faço para sacar?", "resposta": "Os saques são feitos via Pix, direto para a conta cadastrada no seu CPF." },
+    { "pergunta": "A Aviãozinho Bet é confiável?", "resposta": "Sim. Seus dados e pagamentos são protegidos, os saques são feitos via Pix e você conta com ferramentas de jogo responsável para definir limites." },
+    { "pergunta": "Posso jogar pelo celular?", "resposta": "Sim. A Aviãozinho Bet funciona direto no navegador do celular, sem precisar baixar nada." }
+  ]
+}
